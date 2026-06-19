@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Jornal Histórico - Página 2</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 15mm 12mm;
+            background-color: #f7f4eb;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Times New Roman', Times, serif;
+            color: #2b2b2b;
+            background-color: #f7f4eb;
+            line-height: 1.4;
+            font-size: 10.5pt;
+        }
+
+        /* Cabeçalho do Jornal */
+        .journal-header {
+            text-align: center;
+            border-bottom: 4px double #333;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        .journal-title {
+            font-size: 26pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 0;
+        }
+
+        .journal-meta {
+            display: table;
+            width: 100%;
+            font-size: 9pt;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-top: 1px solid #333;
+            margin-top: 5px;
+            padding-top: 4px;
+        }
+
+        .meta-left { display: table-cell; text-align: left; }
+        .meta-center { display: table-cell; text-align: center; font-weight: bold; }
+        .meta-right { display: table-cell; text-align: right; }
+
+        /* Título da Página */
+        .page-title-area {
+            background-color: #3e2723;
+            color: #f7f4eb;
+            padding: 8px 12px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .page-title-area h1 {
+            margin: 0;
+            font-size: 14pt;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Layout em colunas */
+        .main-layout {
+            display: table;
+            width: 100%;
+            table-layout: fixed;
+        }
+
+        .main-column {
+            display: table-cell;
+            width: 68%;
+            padding-right: 15px;
+            vertical-align: top;
+        }
+
+        .side-column {
+            display: table-cell;
+            width: 32%;
+            border-left: 1px solid #999;
+            padding-left: 15px;
+            vertical-align: top;
+        }
+
+        /* Reportagem Principal */
+        .main-article h2 {
+            font-size: 16pt;
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+            line-height: 1.2;
+        }
+
+        .lead-paragraph {
+            font-size: 11pt;
+            font-weight: bold;
+            font-style: italic;
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        .article-text {
+            text-align: justify;
+            margin-bottom: 12px;
+        }
+
+        .sub-section {
+            margin-top: 12px;
+            margin-bottom: 6px;
+        }
+
+        .sub-section h3 {
+            font-size: 11.5pt;
+            margin: 0 0 4px 0;
+            color: #3e2723;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 2px;
+        }
+
+        /* Lista de Contribuições */
+        .contributions-list {
+            margin: 6px 0;
+            padding-left: 15px;
+        }
+
+        .contributions-list li {
+            margin-bottom: 6px;
+            text-align: justify;
+        }
+
+        .contributions-list strong {
+            color: #3e2723;
+        }
+
+        /* Secção Lateral de Curiosidade */
+        .curiosity-box {
+            background-color: #eae4d3;
+            border: 1px solid #9e8e75;
+            padding: 12px;
+            margin-bottom: 15px;
+        }
+
+        .curiosity-box h2 {
+            font-size: 12pt;
+            margin-top: 0;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            color: #5d4037;
+            border-bottom: 2px solid #5d4037;
+            padding-bottom: 3px;
+            text-align: center;
+        }
+
+        .curiosity-box p {
+            font-size: 9.5pt;
+            margin: 0;
+            text-align: justify;
+            font-style: italic;
+        }
+
+        .highlight-stat {
+            display: block;
+            font-size: 14pt;
+            font-weight: bold;
+            color: #d32f2f;
+            text-align: center;
+            margin: 8px 0;
+        }
+
+        /* Rodapé da Página */
+        .page-footer {
+            border-top: 1px solid #333;
+            margin-top: 20px;
+            padding-top: 5px;
+            text-align: center;
+            font-size: 8pt;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="journal-header">
+        <div class="journal-title">Diário da História</div>
+        <div class="journal-meta">
+            <div class="meta-left">Edição Especial de Resgate Histórico</div>
+            <div class="meta-center">ANO I - Nº 02</div>
+            <div class="meta-right">Junho de 2026</div>
+        </div>
+    </div>
+
+    <div class="page-title-area">
+        <h1>Página 2: Os Primeiros Habitantes e os Povos Africanos</h1>
+    </div>
+
+    <div class="main-layout">
+        
+        <div class="main-column">
+            <div class="main-article">
+                <h2>A Presença Africana no Paraná: Trabalho, Resistência e a Construção de uma Identidade</h2>
+                
+                <p class="lead-paragraph">
+                    Ao contrário do que a historiografia tradicional muitas vezes propagou, a formação da sociedade paranaense não se limitou à imigração europeia. A força, a cultura e a resiliência dos povos africanos escravizados foram fundamentais para erguer as bases económicas e sociais do estado.
+                </p>
+
+                <div class="sub-section">
+                    <h3>A Chegada dos Escravizados</h3>
+                    <p class="article-text">
+                        Os primeiros africanos escravizados foram trazidos para o território paranaense ainda no século XVII, com o objetivo inicial de suprir a procura de mão de obra na mineração de ouro na região de Paranaguá e no litoral. Com o declínio da atividade aurífera, este fluxo migratório forçado foi redirecionado para o planalto curitibano e a região dos Campos Gerais, acompanhando de perto o nascimento do tropeirismo e a expansão da atividade agrícola.
+                    </p>
+                </div>
+
+                <div class="sub-section">
+                    <h3>O Trabalho nas Fazendas e Cidades</h3>
+                    <p class="article-text">
+                        A atuação da população escravizada foi extremamente diversificada. Nos Campos Gerais, eram responsáveis pela lida direta com o gado, manutenção das pastagens e apoio logístico nas rotas de tropas. Já no litoral e nas primeiras áreas agrícolas, desempenharam papel vital no cultivo da erva-mate, da cana-de-açúcar e na agricultura de subsistência. Nos pequenos centros urbanos que começavam a surgir, como Curitiba, os "escravos de ganho" atuavam como artífices, pedreiros, carpinteiros e quituteiras, movimentando de forma decisiva a economia local.
+                    </p>
+                </div>
+
+                <div class="sub-section">
+                    <h3>Contribuições Culturais: O Legado Vivo</h3>
+                    <p class="article-text">
+                        A herança africana moldou profundamente os hábitos e a identidade do Paraná, permanecendo viva em pilares essenciais do nosso quotidiano:
+                    </p>
+                    <ul class="contributions-list">
+                        <li><strong>Culinária:</strong> A introdução de ingredientes como o azeite de dendê e o uso sistemático do feijão-preto, que serve de base para os pratos mais tradicionais da região.</li>
+                        <li><strong>Religião e Festividades:</strong> A profunda devoção a São Benedito e a Nossa Senhora do Rosário. Festas tradicionais como as Congadas da Lapa e de outras localidades são marcos indeléveis de resistência religiosa e preservação cultural.</li>
+                        <li><strong>Música e Dança:</strong> A cadência e a rítmica dos tambores africanos influenciaram diretamente manifestações locais, como o Fandango Caiçara no litoral, além de lançarem as sementes para o desenvolvimento do samba na região.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="side-column">
+            <div class="curiosity-box">
+                <h2>Curiosidade Histórica</h2>
+                <p>
+                    Muitos registos históricos antigos surpreendem quem acredita que a presença negra no Paraná foi irrelevante antes do século XIX.
+                </p>
+                
+                <span class="highlight-stat">CENSO DE 1798</span>
+                
+                <p>
+                    Dados oficiais do censo populacional realizado em <strong>1798</strong> revelaram que, na antiga Capitania de Paranaguá, <strong>a quantidade de escravizados de origem africana já superava o número total de indígenas</strong> catalogados e integrados às missões e vilas da região.
+                </p>
+                <p style="margin-top: 8px;">
+                    Este dado documental ajuda a desmistificar a tese de um Paraná demograficamente vazio ou puramente europeizado desde as suas origens.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="page-footer">
+        Diário da História - Conteúdo preparado para publicação em repositório GitHub.
+    </div>
+
+</body>
+</html>
